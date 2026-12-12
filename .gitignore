@@ -1,0 +1,36 @@
+# Large SAR datasets and processing outputs
+data/raw/*
+data/processed/*
+data/dem/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/dem/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+venv/
+
+# Scientific and temporary files
+*.h5
+*.he5
+*.tif
+*.tiff
+*.vrt
+*.zip
+*.SAFE/
+*.xml~
+
+# MintPy / InSAR temporary outputs
+pic/
+tmp/
+*.log
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
