@@ -77,22 +77,20 @@ The planned processing workflow is:
 
 ```text
 Joshimath-InSAR/
-├── configs/
 ├── data/
 │   ├── raw/
-│   ├── processed/
-│   └── dem/
-├── docs/
-├── notebooks/
-├── references/
+│   ├── dem/
+│   └── processed/  (local data, excluded from Git)
 ├── results/
 │   ├── figures/
+│   │   ├── 01_joshimath_coherence.png
+│   │   ├── 02_joshimath_unwrapped_phase.png
+│   │   └── 03_exploratory_relative_LOS_displacement.png
 │   └── tables/
-```
-├── scripts/
-├── tests/
+│       └── 01_single_pair_insar_results.md
 ├── .gitignore
 └── README.md
+```
 
 ## 9. Outputs Achieved
 
