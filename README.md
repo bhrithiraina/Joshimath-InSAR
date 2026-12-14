@@ -94,16 +94,20 @@ Joshimath-InSAR/
 ├── .gitignore
 └── README.md
 
-## 9. Expected Outputs
+## 9. Outputs Achieved
 
-- Interferogram network visualizations.
-- Coherence and phase-quality assessments.
-- LOS displacement time-series plots.
-- Mean LOS velocity maps.
-- Geocoded deformation products.
-- Technical documentation and analysis.
+The preliminary analysis has generated:
 
-These are planned outputs. Results will be added only after successful processing and validation.
+- Sentinel-1A descending-track interferometric pair (12-day separation).
+- Coherence assessment for the Joshimath area.
+- Unwrapped phase analysis.
+- Exploratory relative LOS displacement map.
+- Three analysis figures.
+- A numerical results summary.
+
+Refer to `results/figures/` and `results/tables/` for the outputs.
+
+Multi-temporal displacement time series, validated LOS velocity and acceleration maps, and ascending-descending coupling have not yet been generated.
 
 ## 10. Scope and Limitations
 
@@ -115,10 +119,18 @@ Satellite-derived deformation measurements alone cannot establish the cause of s
 
 ## 11. Project Status
 
-**Current stage:** Environment setup and project initialization completed.
+**Completed:**
+- Project repository and InSAR processing environment setup.
+- Sentinel-1A data selection and ASF HyP3 GAMMA processing of one descending-track pair.
+- Coherence and unwrapped phase analysis.
+- Exploratory relative LOS displacement calculation.
+- Results documentation and visualisation.
 
-**Next stage:** Sentinel-1 dataset selection and acquisition, followed by development of the processing workflow.
+**Pending / Future Work:**
+- Multi-temporal SBAS processing using MintPy.
+- Additional interferometric pairs and network inversion.
+- Ascending-track data acquisition and multi-track integration.
+- Atmospheric and residual topographic corrections.
+- Validated displacement time series, velocity and acceleration estimation.
 
----
-
-*Academic project developed for geospatial and aerospace remote-sensing applications.*
+**Current Status:** Preliminary single-pair InSAR analysis. This is not yet a completed multi-track SBAS deformation study.
